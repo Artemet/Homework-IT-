@@ -1,19 +1,26 @@
 body {
-    font-family: Arial, sans-serif; margin: 20px;
+    font-family: Arial, sans-serif;
+    margin: 20px;
 }
 
 table {
-    border-collapse: collapse; margin: 10px 0;
+    border-collapse: collapse;
+    margin: 10px 0;
 }
 
 td, th {
-    border: 1px solid black; padding: 5px; text-align: center;
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
 }
     
 input {
-    width: 50px; text-align: center;
+    width: 50px;
+    text-align: center;
 }
 
 .result {
-    margin-top: 15px; font-weight: bold; color: darkblue;
+    margin-top: 15px;
+    font-weight: bold;
+    color: darkblue;
 }
