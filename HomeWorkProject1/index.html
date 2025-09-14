@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Кратчайший путь</title>
+</head>
+<body>
+    <h2>Поиск кратчайшего пути (алгоритм Дейкстры)</h2>
+
+  <label>Количество вершин: 
+    <input type="number" id="vertexCount" min="2" max="10" value="5">
+  </label>
+  <button onclick="generateTable()">Создать матрицу</button>
+
+  <div id="matrixContainer"></div>
+
+  <div id="pathContainer" style="display:none;">
+    <p>
+      Из вершины:
+      <input type="text" id="start" maxlength="1" size="1">
+      В вершину:
+      <input type="text" id="end" maxlength="1" size="1">
+    </p>
+    <button onclick="findPath()">Найти кратчайший путь</button>
+    <p id="result" class="result"></p>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
